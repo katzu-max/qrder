@@ -1,0 +1,191 @@
+[
+  {
+    "id": "burger-01",
+    "name": "Double Big QRDER Burger",
+    "localPath": "/images/foods/double-big-qrder-burger.jpg",
+    "sizeKb": 143,
+    "artist": "Thank You (21 Millions+) views",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=112571915"
+  },
+  {
+    "id": "burger-02",
+    "name": "Classic QRDER Cheeseburger",
+    "localPath": "/images/foods/classic-qrder-cheeseburger.jpg",
+    "sizeKb": 120,
+    "artist": "Renee Comet (photographer)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=1635314"
+  },
+  {
+    "id": "burger-03",
+    "name": "Crispy Chicken Fillet Burger",
+    "localPath": "/images/foods/crispy-chicken-fillet-burger.jpg",
+    "sizeKb": 94,
+    "artist": "T.Tseng",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=77124016"
+  },
+  {
+    "id": "burger-04",
+    "name": "BBQ Smoked Bacon Burger",
+    "localPath": "/images/foods/bbq-smoked-bacon-burger.jpg",
+    "sizeKb": 146,
+    "artist": "Willis Lam",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=78710265"
+  },
+  {
+    "id": "chicken-01",
+    "name": "1-pc Crispy Chicken w/ Garlic Rice",
+    "localPath": "/images/foods/1pc-crispy-chicken-garlic-rice.jpg",
+    "sizeKb": 266,
+    "artist": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=126320997"
+  },
+  {
+    "id": "chicken-02",
+    "name": "2-pc Crispy Chicken w/ Garlic Rice",
+    "localPath": "/images/foods/2pc-crispy-chicken-garlic-rice.jpg",
+    "sizeKb": 156,
+    "artist": "Evan-Amos",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=17033257"
+  },
+  {
+    "id": "chicken-03",
+    "name": "Spicy Buffalo Chicken Tenders",
+    "localPath": "/images/foods/spicy-buffalo-chicken-tenders.jpg",
+    "sizeKb": 197,
+    "artist": "Missvain",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=133113640"
+  },
+  {
+    "id": "rice-01",
+    "name": "Beef Tapa Rice Bowl w/ Egg",
+    "localPath": "/images/foods/beef-tapa-rice-bowl.jpg",
+    "sizeKb": 142,
+    "artist": "Kguirnela at English Wikipedia",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=11387664"
+  },
+  {
+    "id": "rice-02",
+    "name": "Sizzling Pork Sisig Rice Bowl",
+    "localPath": "/images/foods/sizzling-pork-sisig-rice-bowl.jpg",
+    "sizeKb": 172,
+    "artist": "Obsidian Soul",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=85167683"
+  },
+  {
+    "id": "rice-03",
+    "name": "Sweet & Sour Pork Rice Bowl",
+    "localPath": "/images/foods/sweet-sour-pork-rice-bowl.jpg",
+    "sizeKb": 174,
+    "artist": "RegionVisitor90",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=151800201"
+  },
+  {
+    "id": "side-01",
+    "name": "Golden Crispy French Fries (Large)",
+    "localPath": "/images/foods/golden-crispy-fries-large.jpg",
+    "sizeKb": 113,
+    "artist": "Ceeseven",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=51694939"
+  },
+  {
+    "id": "side-02",
+    "name": "Golden Crispy French Fries (Regular)",
+    "localPath": "/images/foods/golden-crispy-fries-regular.jpg",
+    "sizeKb": 131,
+    "artist": "Chris Woodrich",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=184025076"
+  },
+  {
+    "id": "side-03",
+    "name": "Crispy Onion Rings w/ Aioli",
+    "localPath": "/images/foods/crispy-onion-rings.jpg",
+    "sizeKb": 276,
+    "artist": "RegionVisitor90",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=155579365"
+  },
+  {
+    "id": "side-04",
+    "name": "Extra Garlic Sinangag Rice",
+    "localPath": "/images/foods/garlic-sinangag-rice.jpg",
+    "sizeKb": 670,
+    "artist": "Joost Nusselder",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=112249694"
+  },
+  {
+    "id": "side-05",
+    "name": "Extra Signature Chicken Gravy",
+    "localPath": "/images/foods/signature-chicken-gravy.jpg",
+    "sizeKb": 307,
+    "artist": "KISUMAR123",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=177744988"
+  },
+  {
+    "id": "side-06",
+    "name": "Creamy Mashed Potato Cup",
+    "localPath": "/images/foods/creamy-mashed-potatoes.jpg",
+    "sizeKb": 260,
+    "artist": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=197707669"
+  },
+  {
+    "id": "bev-01",
+    "name": "QRDER Ice Cold Refresher (16oz)",
+    "localPath": "/images/drinks/qrder-ice-cold-refresher.jpg",
+    "sizeKb": 238,
+    "artist": "Neha Deshmukh",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=61855706"
+  },
+  {
+    "id": "bev-02",
+    "name": "Classic Brown Sugar Milk Tea",
+    "localPath": "/images/drinks/brown-sugar-milk-tea.jpg",
+    "sizeKb": 326,
+    "artist": "Battlesnake1",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=148903552"
+  },
+  {
+    "id": "bev-03",
+    "name": "Iced House Calamansi Lemonade",
+    "localPath": "/images/drinks/calamansi-lemonade.jpg",
+    "sizeKb": 155,
+    "artist": "Obsidian Soul",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=88939081"
+  },
+  {
+    "id": "bev-04",
+    "name": "Hot Brewed Batangas Barako Coffee",
+    "localPath": "/images/drinks/batangas-barako-coffee.jpg",
+    "sizeKb": 107,
+    "artist": "Julius Schorzman",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=107645"
+  },
+  {
+    "id": "bev-05",
+    "name": "Chilled Bottled Water (500ml)",
+    "localPath": "/images/drinks/chilled-bottled-water.jpg",
+    "sizeKb": 119,
+    "artist": "Philsacor",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bottle_of_cold_water_with_droplets.jpg"
+  }
+]

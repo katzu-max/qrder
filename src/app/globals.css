@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-maroon: #45030e;
+    --brand-maroon-dark: #2a0208;
+    --brand-maroon-light: #5f0817;
+    --brand-maroon-subtle: #fdf2f4;
+    --brand-strip-green: #00c853;
+    --brand-strip-pink: #ec4899;
+    --brand-strip-blue: #0ea5e9;
+    --brand-strip-yellow: #f59e0b;
+    --brand-strip-coral: #ef4444;
+  }
+
+  body {
+    background-color: #faf9f6;
+    color: #1f2937;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom utility classes for QRDER brand */
+.bg-brand-maroon {
+  background-color: #45030e;
+}
+
+.bg-brand-maroon-dark {
+  background-color: #2a0208;
+}
+
+.bg-brand-maroon-light {
+  background-color: #5f0817;
+}
+
+.bg-brand-maroon-subtle {
+  background-color: #fdf2f4;
+}
+
+.text-brand-maroon {
+  color: #45030e;
+}
+
+.text-brand-maroon-light {
+  color: #5f0817;
+}
+
+.border-brand-maroon {
+  border-color: #45030e;
+}
+
+.border-brand-maroon-light {
+  border-color: #5f0817;
+}
+
+/* Hide scrollbars for clean horizontal swipes */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tap highlights */
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+label,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+.qrder-display {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
